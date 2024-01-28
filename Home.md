@@ -1,4 +1,4 @@
- Welcome to the CodeHS-Badges wiki!
+My Code-HS Badges that I have achieved
 ![](https://uploads.codehs.com/1e035dd2ebd24d710a537ab39bab2d8a)
 ![](https://uploads.codehs.com/e1661d0fbcd997fcdbef01220936a158)
 ![](https://uploads.codehs.com/8c7f229838478a7af2462a82f4a27cb8)
